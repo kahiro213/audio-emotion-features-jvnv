@@ -50,7 +50,7 @@ def extract_features(audio_path, target_sr=16000):
 def infer_label_from_path(path_parts):
     """
     パスのパーツからラベルを推定。
-    JVNVの手元構成が不明なので、先生のルール:
+    :
     'F1' があったら、その次のディレクトリ名をラベルにする。
     例: .../F1/Angry/xxx.wav → 'Angry'
     """
@@ -61,7 +61,7 @@ def infer_label_from_path(path_parts):
     return "unknown"
 
 def main():
-    # 先生のベースディレクトリ（必要に応じて書き換えてOK）
+    # ベースディレクトリ（必要に応じて書き換えてOK）
     base_dir = r"C:\Users\songb\Documents\voicedata\jvnv_ver1\jvnv_v1"
 
     data = []
